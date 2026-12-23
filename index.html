@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>आसान टूल्स - उम्र, प्रतिशत और शब्द गिनने वाला कैलकुलेटर</title>
+<meta name="description" content="मुफ़्त ऑनलाइन टूल्स: उम्र कैलकुलेटर, प्रतिशत कैलकुलेटर और शब्द काउंटर।">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,sans-serif;background:#f4f6f8;color:#1d2430;line-height:1.6}
+  header{background:#1f4fd1;color:#fff;text-align:center;padding:20px 16px}
+  header h1{margin:0;font-size:1.6rem}
+  main{max-width:760px;margin:auto;padding:16px}
+  section{background:#fff;border-radius:10px;padding:16px;margin:16px 0}
+  h2{margin-top:0;font-size:1.2rem}
+  input,textarea,button{width:100%;padding:10px;margin:6px 0;font:inherit;border:1px solid #ccd;border-radius:8px}
+  button{background:#1f4fd1;color:#fff;border:0;cursor:pointer}
+  .result{font-weight:700;min-height:1.6em}
+  .ad{margin:16px 0;text-align:center;overflow-x:auto}
+  .ad:empty{border:2px dashed #aab;padding:20px;color:#778}
+  .ad:empty::after{content:"विज्ञापन की जगह " attr(data-slot)}
+  footer{text-align:center;padding:20px;font-size:.9rem;color:#667}
+  html{scroll-behavior:smooth}
+  body{background:#eef1f7}
+  header{background:linear-gradient(135deg,#14276b,#2f6bea);padding:36px 16px}
+  header h1{font-size:2.1rem}
+  nav{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 2px 8px #0001;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:10px}
+  nav a,.toc a{color:#1f4fd1;text-decoration:none;font-weight:600}
+  section,article{background:#fff;border-radius:14px;padding:20px;margin:18px 0;box-shadow:0 4px 16px #14276b12;scroll-margin-top:100px}
+  article h2{color:#14276b;line-height:1.35}
+  article h3{font-size:1.02rem;margin-bottom:4px}
+  .tag{display:inline-block;background:#e6edff;color:#1f4fd1;border-radius:20px;padding:2px 12px;font-size:.8rem;font-weight:700}
+  footer{background:#111a3a;color:#cbd3ee}
+</style>
+</head>
+<body>
+<header>
+  <h1>आसान टूल्स</h1>
+  <div>रोज़ काम आने वाले मुफ़्त कैलकुलेटर</div>
+</header>
+<nav><a href="#tools">टूल्स</a><a href="#articles">लेख</a><a href="#about">हमारे बारे में</a></nav>
+<main id="tools">
+  <div class="ad" data-slot="1"><!-- AD CODE 1 --></div>
+
+  <section>
+    <h2>उम्र कैलकुलेटर</h2>
+    <label for="dob">जन्म तारीख</label>
+    <input type="date" id="dob">
+    <button onclick="age()">उम्र निकालें</button>
+    <div class="result" id="ageOut"></div>
+  </section>
+
+  <div class="ad" data-slot="2"><!-- AD CODE 2 --></div>
+  <div class="ad" data-slot="3"><!-- AD CODE 3 --></div>
+
+  <section>
+    <h2>प्रतिशत कैलकुलेटर</h2>
+    <input type="number" id="got" placeholder="मिले हुए अंक">
+    <input type="number" id="total" placeholder="कुल अंक">
+    <button onclick="percent()">प्रतिशत निकालें</button>
+    <div class="result" id="perOut"></div>
+  </section>
+
+  <div class="ad" data-slot="4"><!-- AD CODE 4 --></div>
+  <div class="ad" data-slot="5"><!-- AD CODE 5 --></div>
+
+  <section>
+    <h2>शब्द काउंटर</h2>
+    <textarea id="text" rows="5" placeholder="यहाँ लिखें या पेस्ट करें" oninput="count()"></textarea>
+    <div class="result" id="wordOut">शब्द: 0 | अक्षर: 0</div>
+  </section>
+
+  <div class="ad" data-slot="6"><!-- AD CODE 6 --></div>
+  <div class="ad" data-slot="7"><!-- AD CODE 7 --></div>
+
+  <section id="articles" class="toc"><h2>ताज़ा लेख</h2><p><a href="#a1">पढ़ाई का टाइम टेबल कैसे बनाएँ</a></p><p><a href="#a2">ऑनलाइन धोखाधड़ी से कैसे बचें</a></p><p><a href="#a3">महीने का बजट कैसे बनाएँ</a></p></section>
+
+  <article id="a1"><span class="tag">पढ़ाई</span><h2>पढ़ाई का ऐसा टाइम टेबल कैसे बनाएँ जो सच में चले</h2><p>ज़्यादातर टाइम टेबल इसलिए टूट जाते हैं क्योंकि वे बहुत सख़्त होते हैं। शुरुआत छोटी रखें और देखें कि आप रोज़ असल में कितनी देर पढ़ पाते हैं।</p><h3>कठिन विषय पहले</h3><p>जिस समय आपका दिमाग़ सबसे ताज़ा रहता है, वह समय कठिन विषय को दें। आसान काम बाद में रखें।</p><h3>बीच में छोटा ब्रेक</h3><p>25 से 50 मिनट पढ़कर 5 से 10 मिनट का ब्रेक लें। ब्रेक में फ़ोन देखने की जगह थोड़ा टहलें।</p><h3>दोहराना न भूलें</h3><p>नया पढ़ा हुआ अगले दिन और फिर एक हफ़्ते बाद दोहराएँ। किताब बंद करके खुद से सवाल पूछना सिर्फ़ दोबारा पढ़ने से ज़्यादा असरदार होता है।</p></article>
+
+
+  <div class="ad" data-slot="8"><!-- AD CODE 8 --></div>
+  <article id="a2"><span class="tag">इंटरनेट सुरक्षा</span><h2>ऑनलाइन धोखाधड़ी से बचने के आसान तरीके</h2><p>ठग अक्सर जल्दबाज़ी और डर का सहारा लेते हैं। कोई तुरंत पैसे या जानकारी माँगे तो रुकें और जाँच करें।</p><h3>OTP और PIN किसी को न दें</h3><p>बैंक फ़ोन करके आपका OTP या PIN नहीं माँगता। पैसे <b>पाने</b> के लिए UPI PIN डालने की ज़रूरत नहीं होती।</p><h3>अनजान लिंक से सावधान</h3><p>इनाम, KYC या बिजली कटने वाले संदेशों के लिंक पर क्लिक न करें। आधिकारिक ऐप या वेबसाइट खुद खोलें।</p><h3>धोखा हो जाए तो</h3><p>तुरंत 1930 पर कॉल करें, अपने बैंक को बताएँ और cybercrime.gov.in पर शिकायत दर्ज करें।</p></article>
+
+  <div class="ad" data-slot="9"><!-- AD CODE 9 --></div>
+  <article id="a3"><span class="tag">पैसा</span><h2>महीने का बजट बनाने का सरल तरीका</h2><p>बजट का मतलब हर खर्च रोकना नहीं, बल्कि यह जानना है कि पैसा कहाँ जा रहा है।</p><h3>पहले एक महीना लिखें</h3><p>हर खर्च नोट करें, चाहे वह 10 रुपये की चाय ही क्यों न हो।</p><h3>50-30-20 का नियम</h3><p>एक लोकप्रिय तरीका है: आमदनी का 50% ज़रूरतों, 30% इच्छाओं और 20% बचत या कर्ज़ चुकाने में। अपनी स्थिति के हिसाब से इसे बदल सकते हैं।</p><h3>बचत सबसे पहले</h3><p>सैलरी आते ही बचत का हिस्सा अलग कर दें और आपातकाल के लिए धीरे-धीरे कुछ महीनों के खर्च जितना पैसा जोड़ें।</p></article>
+
+  <div class="ad" data-slot="10"><!-- AD CODE 10 --></div>
+  <section id="about"><h2>हमारे बारे में</h2><p>आसान टूल्स पर रोज़ काम आने वाले मुफ़्त कैलकुलेटर और सरल हिंदी लेख मिलते हैं। आप टूल्स में जो लिखते हैं, उसका हिसाब आपके ब्राउज़र में ही होता है।</p><h3>गोपनीयता</h3><p>इस साइट पर तीसरे पक्ष के विज्ञापन दिखाए जाते हैं। विज्ञापन कंपनियाँ कुकीज़ या इसी तरह की तकनीक से जानकारी ले सकती हैं।</p></section>
+</main>
+<footer>© 2026 आसान टूल्स</footer>
+<script>
+const $ = id => document.getElementById(id);
+function age(){
+  const v = $('dob').value, now = new Date();
+  const [y,m,d] = v.split('-').map(Number);
+  if(!v || new Date(y,m-1,d) > now){ $('ageOut').textContent = 'सही जन्म तारीख भरें।'; return; }
+  let years = now.getFullYear()-y, months = now.getMonth()-(m-1), days = now.getDate()-d;
+  if(days < 0){
+    months--;
+    const prevLen = new Date(now.getFullYear(), now.getMonth(), 0).getDate();
+    days = now.getDate() + Math.max(prevLen-d, 0);
+  }
+  if(months < 0){ years--; months += 12; }
+  $('ageOut').textContent = `${years} साल, ${months} महीने, ${days} दिन`;
+}
+function percent(){
+  const g = parseFloat($('got').value), t = parseFloat($('total').value);
+  $('perOut').textContent = (g >= 0 && t > 0 && g <= t) ? (g/t*100).toFixed(2)+'%' : 'सही अंक भरें।';
+}
+function count(){
+  const s = $('text').value.trim();
+  $('wordOut').textContent = `शब्द: ${s ? s.split(/\s+/).length : 0} | अक्षर: ${[...$('text').value].length}`;
+}
+</script>
+</body>
+</html>
